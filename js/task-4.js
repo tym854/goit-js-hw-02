@@ -9,9 +9,9 @@ function getShippingCost(country) {
         case "Chile":
             return `Shipping to Chile will cost ${Chile} credits`;
         case "Australia":
-            return `Shipping to China will cost ${Australia} credits`;
+            return `Shipping to Australia will cost ${Australia} credits`;
         case "Jamaica":
-            return `Shipping to China will cost ${Jamaica} credits`;
+            return `Shipping to Jamaica will cost ${Jamaica} credits`;
         default:
             return "Sorry, there is no delivery to your country"
     }
